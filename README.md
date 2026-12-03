@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# dockitect <img src="man/figures/dockitect-animated-logo.svg" align="right" width="139" />
+# dockitect <picture><source media="(prefers-color-scheme: dark)" srcset="man/figures/dockitect-animated-logo-dark.svg"><img src="man/figures/dockitect-animated-logo.svg" align="right" width="139" /></picture>
 
 <!-- badges: start -->
 
